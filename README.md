@@ -78,13 +78,17 @@ These commands can only be executed by users with administrator privileges on th
 - `setscheduledisplay <enable/disable>`
   - Sets whether to display the maintenance schedule in the server status message.
 
+  > Example
+  >
+  > <img width="641" height="719" alt="maintenance_schedule_20261201_1" src="https://github.com/user-attachments/assets/aeae5ce8-8acc-406c-8bdc-cbfb3936b081" />
+
 - `setnotification <enable/disable> [text_channel] [role] [auto_delete]`
   - Sets notifications to be sent when the server status changes.
 	- If `[text_channel]` is not specified, it is set to send to the channel where the command was executed.
 	- If `[role]` is specified, the specified role will be mentioned when the notification message is sent.
 	- If `[auto_delete]` is specified, the notification message will be automatically deleted after the specified time elapses.
 	  - Setting `[auto_delete]` to `0` seconds disables it. (Default value is `10` seconds.)
-  > Notification Example
+  > Example
   >
   > <img width="404" height="581" alt="notification_20261108_1" src="https://github.com/user-attachments/assets/30fd8e78-76da-480f-93b8-2d7863807821" />
   > <img width="473" height="554" alt="notification_20261108_2" src="https://github.com/user-attachments/assets/4f399737-6513-4c82-9de3-0fbcee9b5d3d" />
