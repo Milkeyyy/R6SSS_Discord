@@ -78,13 +78,17 @@ Discord のテキストチャンネルにレインボーシックス シージ�
 - `setscheduledisplay <有効/無効>`
   - サーバーステータスメッセージにメンテナンススケジュールを表示するかどうかを設定します。
 
+  > 例
+  >
+  > <img width="641" height="719" alt="maintenance_schedule_20261201_1" src="https://github.com/user-attachments/assets/aeae5ce8-8acc-406c-8bdc-cbfb3936b081" />
+
 - `setnotification <有効/無効> [テキストチャンネル] [ロール] [自動削除]`
   - サーバーステータスに変化があった際に送信される通知を設定します。
 	- `テキストチャンネル` を設定しなかった場合は、コマンドを実行したチャンネルへ送信されるように設定されます。
 	- `ロール` を設定すると、通知メッセージの送信時に指定されたロールへメンションを行います。
 	- `自動削除` を設定すると、指定された時間が経過すると通知メッセージが自動的に削除されるようになります。
 	  - `自動削除` は `0` 秒に設定すると無効になります。 (初期値は `10` 秒です。)
-  > 通知の例
+  > 例
   >
   > <img width="404" height="581" alt="notification_20261108_1" src="https://github.com/user-attachments/assets/30fd8e78-76da-480f-93b8-2d7863807821" />
   > <img width="473" height="554" alt="notification_20261108_2" src="https://github.com/user-attachments/assets/4f399737-6513-4c82-9de3-0fbcee9b5d3d" />
