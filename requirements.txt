@@ -14,7 +14,7 @@ chardet==6.0.0.post1
     # via mbstrdecoder
 datetimerange==2.3.2
     # via r6sss
-dnspython==2.9.1
+dnspython==2.9.2
     # via pymongo
 frozenlist==1.8.0
     # via
@@ -22,9 +22,9 @@ frozenlist==1.8.0
     #   aiosignal
 h11==0.16.0 ; sys_platform != 'emscripten'
     # via httpcore2
-httpcore2==2.16.0 ; sys_platform != 'emscripten'
+httpcore2==2.16.2 ; sys_platform != 'emscripten'
     # via httpx2
-httpx2==2.16.0
+httpx2==2.16.2
     # via
     #   r6sss
     #   r6sss-discord
@@ -41,7 +41,7 @@ multidict==7.2.1
     # via
     #   aiohttp
     #   yarl
-packaging==26.3
+packaging==26.4
     # via typepy
 propcache==0.5.4
     # via
@@ -53,9 +53,9 @@ py-cord==2.8.1
     #   r6sss-discord
 pycord-i18n==1.2.1
     # via r6sss-discord
-pymongo==4.19.0
+pymongo==4.20.2
     # via r6sss-discord
-python-box==7.4.1
+python-box==8.0.1
     # via r6sss-discord
 python-dateutil==2.9.0.post0
     # via
@@ -86,7 +86,7 @@ typing-extensions==4.16.0
     #   py-cord
 tzdata==2026.6
     # via r6sss-discord
-uuid-utils==1.2.0
+uuid-utils==1.3.0
     # via r6sss-discord
 yarl==1.25.1
     # via aiohttp
