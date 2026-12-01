@@ -1,20 +1,20 @@
 [project]
 name = "r6sss-discord"
-version = "2.8.0"
+version = "2.7.4"
 description = "R6SSS Discord Bot"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "httpx2>=2.16.0",
+    "httpx2>=2.16.2",
     "py-cord>=2.8.1",
     "pycord-i18n>=1.2.1",
-    "pymongo>=4.19.0",
-    "python-box>=7.4.1",
+    "pymongo>=4.20.2",
+    "python-box>=8.0.1",
     "python-dotenv>=1.2.4",
     "r6sss>=0.3.0",
     "six>=1.17.0",
     "tzdata>=2026.6",
-    "uuid-utils>=1.2.0",
+    "uuid-utils>=1.3.0",
 ]
 
 [tool.uv]
@@ -96,5 +96,5 @@ project-includes = [
 dev = [
     "pip-licenses>=5.5.5",
     "pytest>=9.2.0",
-    "pytest-asyncio>=1.4.1.post1",
+    "pytest-asyncio>=1.5.0",
 ]
